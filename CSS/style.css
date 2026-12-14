@@ -266,7 +266,8 @@ footer {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 3px solid var(--sunglow);
 }
 
 @media (max-width: 999px) {

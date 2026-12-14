@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cannons Coffee | Inquiry</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <h1>Cannons Coffee Inquiry</h1>
+
+    <form id="inquiry-form">
+        <p>
+            <label for="name">Name</label><br>
+            <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+            <label for="phone">Phone Number</label><br>
+            <input type="tel" id="phone" name="phone" required>
+        </p>
+
+        <p>
+            <label for="comments">Comments</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="40" required></textarea>
+        </p>
+
+        <p>
+            <label for="flavor">Favorite Coffee Flavor</label><br>
+            <select id="flavor" name="flavor" required>
+                <option value="">-- Choose a flavor --</option>
+                <option value="Vanilla">Vanilla</option>
+                <option value="Hazelnut">Hazelnut</option>
+                <option value="Caramel">Caramel</option>
+                <option value="Mocha">Mocha</option>
+            </select>
+        </p>
+
+        <fieldset>
+            <legend>I am interested in:</legend>
+            <label>
+                <input type="radio" name="interest" value="buying coffee" required>
+                Buying coffee
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="interest" value="seeking employment">
+                Seeking employment
+            </label>
+        </fieldset>
+
+        <p>
+            <button type="submit">Submit</button>
+        </p>
+    </form>
+
+    <div id="message"></div>
+
+    <script src="custom-inquiry.js"></script>
+</body>
+
+</html>
