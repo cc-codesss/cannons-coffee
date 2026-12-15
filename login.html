@@ -4,33 +4,62 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cannons Coffee | Login</title>
-  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/forms.css">
 </head>
 <body>
-  <h1>Cannons Coffee Login</h1>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <!-- Change this src to your header logo file -->
+      <img src="images/logo.png" alt="Beans of Joy leaf logo">
+      <span>Cannons Coffee</span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="coffee.html">Coffee</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="inquiry.html">Inquiry</a>
+      <a href="login.html" class="active">Login</a>
+    </nav>
+  </header>
 
-  <form id="login-form">
-    <p>
-      <label for="name">Name</label><br>
-      <input type="text" id="name" name="name" required>
-    </p>
+  <main>
+    <div class="form-wrap">
+      <h2>Login</h2>
 
-    <p>
-      <label for="email">Email</label><br>
-      <input type="email" id="email" name="email" required>
-    </p>
+      <form id="login-form">
+        <p>
+          <label for="name">Name</label><br>
+          <input type="text" id="name" name="name" required>
+        </p>
 
-    <p>
-      <label for="password">Password</label><br>
-      <input type="password" id="password" name="password" required>
-    </p>
+        <p>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
 
-    <p>
-      <button type="submit">Submit</button>
-    </p>
-  </form>
+        <p>
+          <label for="password">Password</label><br>
+          <input type="password" id="password" name="password" required>
+        </p>
 
-  <div id="message"></div>
+        <p>
+          <button type="submit">Submit</button>
+        </p>
+      </form>
+
+      <div id="message"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <!-- Change this src to your full footer logo file -->
+    <img src="images/footer-logo.png" alt="Cannons Coffee - Beans of Joy - Est. 2014">
+    <p>&copy; 2026 Cannons Coffee. All Rights Reserved.</p>
+  </footer>
 
   <script src="custom-login.js"></script>
 </body>

@@ -1,69 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cannons Coffee | Inquiry</title>
-    <link rel="stylesheet" href="CSS/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cannons Coffee | Inquiry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/forms.css">
 </head>
-
 <body>
-    <h1>Cannons Coffee Inquiry</h1>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <!-- Change this src to your header logo file -->
+      <img src="images/logo.png" alt="Beans of Joy leaf logo">
+      <span>Cannons Coffee</span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="coffee.html">Coffee</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="inquiry.html" class="active">Inquiry</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
 
-    <form id="inquiry-form">
+  <main>
+    <div class="form-wrap">
+      <h2>Inquiry</h2>
+
+      <form id="inquiry-form">
         <p>
-            <label for="name">Name</label><br>
-            <input type="text" id="name" name="name" required>
+          <label for="name">Name</label><br>
+          <input type="text" id="name" name="name" required>
         </p>
 
         <p>
-            <label for="email">Email</label><br>
-            <input type="email" id="email" name="email" required>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" required>
         </p>
 
         <p>
-            <label for="phone">Phone Number</label><br>
-            <input type="tel" id="phone" name="phone" required>
+          <label for="phone">Phone Number</label><br>
+          <input type="tel" id="phone" name="phone" required>
         </p>
 
         <p>
-            <label for="comments">Comments</label><br>
-            <textarea id="comments" name="comments" rows="4" cols="40" required></textarea>
+          <label for="comments">Comments</label><br>
+          <textarea id="comments" name="comments" rows="4" required></textarea>
         </p>
 
         <p>
-            <label for="flavor">Favorite Coffee Flavor</label><br>
-            <select id="flavor" name="flavor" required>
-                <option value="">-- Choose a flavor --</option>
-                <option value="Vanilla">Vanilla</option>
-                <option value="Hazelnut">Hazelnut</option>
-                <option value="Caramel">Caramel</option>
-                <option value="Mocha">Mocha</option>
-            </select>
+          <label for="flavor">Favorite Coffee Flavor</label><br>
+          <select id="flavor" name="flavor" required>
+            <option value="">-- Choose a flavor --</option>
+            <option value="Vanilla">Vanilla</option>
+            <option value="Hazelnut">Hazelnut</option>
+            <option value="Caramel">Caramel</option>
+            <option value="Mocha">Mocha</option>
+          </select>
         </p>
 
         <fieldset>
-            <legend>I am interested in:</legend>
-            <label>
-                <input type="radio" name="interest" value="buying coffee" required>
-                Buying coffee
-            </label>
-            <br>
-            <label>
-                <input type="radio" name="interest" value="seeking employment">
-                Seeking employment
-            </label>
+          <legend>I am interested in:</legend>
+          <label>
+            <input type="radio" name="interest" value="buying coffee" required>
+            Buying coffee
+          </label>
+          <br>
+          <label>
+            <input type="radio" name="interest" value="seeking employment">
+            Seeking employment
+          </label>
         </fieldset>
 
         <p>
-            <button type="submit">Submit</button>
+          <button type="submit">Submit</button>
         </p>
-    </form>
+      </form>
 
-    <div id="message"></div>
+      <div id="message"></div>
+    </div>
+  </main>
 
-    <script src="custom-inquiry.js"></script>
+  <footer class="site-footer">
+    <!-- Change this src to your full footer logo file -->
+    <img src="images/footer-logo.png" alt="Cannons Coffee - Beans of Joy - Est. 2014">
+    <p>&copy; 2026 Cannons Coffee. All Rights Reserved.</p>
+  </footer>
+
+  <script src="custom-inquiry.js"></script>
 </body>
-
 </html>
